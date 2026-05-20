@@ -48,6 +48,8 @@ integrative-synthesis/
 |── presentation.md
 |── presentation_diagrams.md
 |── presentation.html
+|── presentation.pptx
+|── presentation.pdf
 ├── requirements.in
 ├── requirements.txt
 ├── synthesis_results.json
