@@ -24,6 +24,8 @@ The Scenario Reasoning Agent accepts natural language infrastructure scenarios a
 | `architecture_diagrams.md` | Architecture diagrams |
 | `presentation.md` | Marp slide deck for defense - source in markdown |
 | `presentation.html` | Marp slide deck for defense - rendered in html |
+| `presentation.pptx` | Marp slide deck for defense - rendered in pptx |
+| `presentation.pdf` | Marp slide deck for defense - rendered in pdf |
 | `presentation_diagrams.md` | Mermaid source for architecture diagrams |
 | `images/` | Generated PNG diagrams for presentation |
 
