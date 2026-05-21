@@ -193,7 +193,9 @@ pandoc Reflective_Synthesis_Paper.md -o Reflective_Synthesis_Paper.pdf
 ## 10. Generate presentation
 
 ```bash
-marp --html presentation.md
+marp --allow-local-files --html presentation.md
+marp --allow-local-files --pptx presentation.md
+marp --allow-local-files --pdf presentation.md
 ```
 
 ## 11. Generate Final `requirements.txt`
